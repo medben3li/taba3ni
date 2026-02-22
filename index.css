@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nexus-bg: #0A0A0A;
+  --color-nexus-emerald: #10B981;
+}
+
+:root {
+  --bg: #0A0A0A;
+  --text: #FFFFFF;
+  --border: rgba(255, 255, 255, 0.1);
+  --surface: rgba(255, 255, 255, 0.05);
+}
+
+.light {
+  --bg: #F9FAFB;
+  --text: #111827;
+  --border: rgba(0, 0, 0, 0.1);
+  --surface: rgba(0, 0, 0, 0.05);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.border-nexus {
+  border-color: var(--border);
+}
+
+.bg-nexus-surface {
+  background-color: var(--surface);
+}
